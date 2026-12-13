@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About, Manasvini Kottapally</title>
+<meta name="claude:search" content="Personal portfolio site for a software engineer working on cloud infrastructure, backend APIs and data pipelines. Each page fits one screen; tabs and Next buttons step through jobs, projects and skills while a clean 3D drawing of a cloud system lights up the parts each one used. Black, white and electric blue, like an app-style developer portfolio or online resume. This page covers background, skills and education.">
+<meta name="description" content="Background, skills and education.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manasvinicodes.me/about.html">
+<meta property="og:title" content="About, Manasvini Kottapally">
+<meta property="og:description" content="Background, skills and education.">
+<meta property="og:image" content="https://manasvinicodes.me/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4bff'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3EMK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scene" aria-hidden="true"></div>
+<div class="hud" aria-hidden="true"><i></i><span id="stage">The whole stack</span></div>
+<nav aria-label="Pages"><div><a class="me" href="index.html">Manasvini Kottapally</a><div class="links"><a href="index.html">Home</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="about.html" aria-current=page>About</a><a href="contact.html">Contact</a></div></div></nav>
+<main>
+<div class="panel deck">
+  <h1>About</h1>
+  <p class="intro">I build the systems behind data products: the infrastructure they run on, the pipelines that feed them and the APIs that serve them.</p>
+  <div class="tabs" role="tablist" aria-label="About"><button type="button" role="tab" aria-controls="path" class="hov" data-hl="cells,etl" data-yaw="-0.2" data-s="From electrical engineering to data">My path</button><button type="button" role="tab" aria-controls="skills" class="hov" data-hl="all" data-yaw="0" data-s="Hover a group to see where it fits">Skills</button><button type="button" role="tab" aria-controls="education" class="hov" data-hl="" data-yaw="0.15" data-s="Education">Education</button></div>
+  <div class="slides"><section class="slide" role="tabpanel" id="path" aria-label="My path" data-hl="cells,etl" data-yaw="-0.2" data-s="From electrical engineering to data" hidden><div class="prose">
+      <p>I started in electrical and electronics engineering at Osmania University, then moved into software through data and cloud work at Cognizant and Accenture.</p>
+      <p>At Accenture I automated AWS infrastructure with Terraform and Packer, sped up deployments with CI/CD and tuned ETL pipelines. I then came to Boston for an MS in Information Systems at Northeastern.</p>
+      <p>My co-op at LG Energy Solution Vertech brought both halves together: battery systems from my engineering background, and the backend, data and cloud work I'd been doing since.</p></div></section><section class="slide" role="tabpanel" id="skills" aria-label="Skills" data-hl="all" data-yaw="0" data-s="Hover a group to see where it fits" hidden><p class="sub" style="margin:0">Hover or tab to a group to light up where it sits in the system.</p><div class="sk"><div class="row hov" tabindex="0" data-hl="etl,api,dash" data-s="Languages and frameworks"><b>Languages and frameworks</b><span>Python, SQL, JavaScript, Bash, FastAPI, Flask, React, Node.js</span></div><div class="row hov" tabindex="0" data-hl="vpc" data-s="Cloud and DevOps"><b>Cloud and DevOps</b><span>AWS (EC2, RDS, S3, ALB, Auto Scaling, IAM, KMS, CloudWatch), Terraform, Packer, Docker, Kubernetes, GitHub Actions</span></div><div class="row hov" tabindex="0" data-hl="cells,etl,storage" data-s="Data"><b>Data</b><span>Snowflake, Pandas, Parquet, DVC, MySQL, Oracle, MongoDB, ETL and data quality checks</span></div><div class="row hov" tabindex="0" data-hl="workers,api,dash" data-s="Backend and AI"><b>Backend and AI</b><span>Celery, Redis, REST APIs, caching, LangChain, Hugging Face, Chroma, scikit-learn</span></div></div></section><section class="slide" role="tabpanel" id="education" aria-label="Education" data-hl="" data-yaw="0.15" data-s="Education" hidden><dl class="edu" style="margin-top:0">
+      <div><dt>Northeastern University</dt><dd><b>MS in Information Systems</b><br>Boston, MA. December 2026.</dd></div>
+      <div><dt>Osmania University</dt><dd><b>BTech in Electrical and Electronics Engineering</b><br>Hyderabad, India. May 2022.</dd></div></dl></section></div>
+  <div class="pager"><span class="n"></span><button class="btn pv" type="button">Previous</button><button class="btn p nx" type="button">Next</button></div>
+</div>
+</main>
+<div class="pnav" role="navigation" aria-label="Previous and next page"><a class="prev" href="projects.html" data-name="Projects"><i class="chev l" aria-hidden="true"></i><span>Back:</span> Projects</a><a class="next" href="contact.html" data-name="Contact"><span>Next:</span> Contact<i class="chev" aria-hidden="true"></i></a></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="scene.js"></script>
+<script src="deck.js"></script>
+</body>
+</html>

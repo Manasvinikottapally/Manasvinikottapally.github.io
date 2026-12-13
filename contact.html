@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact, Manasvini Kottapally</title>
+<meta name="claude:search" content="Personal portfolio site for a software engineer working on cloud infrastructure, backend APIs and data pipelines. Each page fits one screen; tabs and Next buttons step through jobs, projects and skills while a clean 3D drawing of a cloud system lights up the parts each one used. Black, white and electric blue, like an app-style developer portfolio or online resume. This page has contact links and a message form that opens an email.">
+<meta name="description" content="Get in touch about software, cloud and data engineering roles.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manasvinicodes.me/contact.html">
+<meta property="og:title" content="Contact, Manasvini Kottapally">
+<meta property="og:description" content="Get in touch about software, cloud and data engineering roles.">
+<meta property="og:image" content="https://manasvinicodes.me/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4bff'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3EMK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scene" aria-hidden="true"></div>
+<div class="hud" aria-hidden="true"><i></i><span id="stage">Let's build the next one</span></div>
+<nav aria-label="Pages"><div><a class="me" href="index.html">Manasvini Kottapally</a><div class="links"><a href="index.html">Home</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html" aria-current=page>Contact</a></div></div></nav>
+<main>
+<div class="panel deck">
+  <h1>Let's talk</h1>
+  <p class="intro">I'm looking for full-time software, cloud and data engineering roles. Email is the fastest way to reach me.</p>
+  <div class="tabs" role="tablist" aria-label="Let's talk"><button type="button" role="tab" aria-controls="reach" class="hov" data-hl="all" data-yaw="0" data-s="Let's build the next one">Reach me</button><button type="button" role="tab" aria-controls="message" class="hov" data-hl="api,dash" data-yaw="0.2" data-s="Write me a message">Send a message</button></div>
+  <div class="slides"><section class="slide" role="tabpanel" id="reach" aria-label="Reach me" data-hl="all" data-yaw="0" data-s="Let's build the next one" hidden><p class="mail" style="font-size:clamp(18px,2vw,22px);margin:0">manasvinikottapally@outlook.com</p>
+      <div class="cta"><a class="btn p" href="mailto:manasvinikottapally@outlook.com">Email me</a><button class="btn" id="copy" type="button">Copy email</button><a class="btn" href="https://www.linkedin.com/in/manasvini-kottapally">LinkedIn</a><a class="btn" href="https://github.com/manasvinikottapally">GitHub</a></div>
+      <p class="note" id="copied" role="status" style="margin-top:10px"></p></section><section class="slide" role="tabpanel" id="message" aria-label="Send a message" data-hl="api,dash" data-yaw="0.2" data-s="Write me a message" hidden><form id="msg" novalidate>
+      <label>Your name<input id="fn" name="name" autocomplete="name" required></label>
+      <label>Your email<input id="fe" name="email" type="email" autocomplete="email"></label>
+      <label>Message<textarea id="fm" name="message" required></textarea></label>
+      <div><button class="btn p" type="submit">Open in my email app</button></div>
+      <p class="note" id="formnote" role="status">This opens your email app with the message filled in, ready to send.</p></form></section></div>
+  <div class="pager"><span class="n"></span><button class="btn pv" type="button">Previous</button><button class="btn p nx" type="button">Next</button></div>
+</div>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  $('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText('manasvinikottapally@outlook.com'); $('copied').textContent = 'Email copied.'; }
+    catch (e) { $('copied').textContent = "Copy didn't work here. The address is shown above."; }
+  });
+  $('msg').addEventListener('submit', e => {
+    e.preventDefault();
+    const n = $('fn').value.trim(), m = $('fm').value.trim(), f = $('fe').value.trim();
+    if (!n || !m) { $('formnote').textContent = 'Add your name and a message first.'; return; }
+    const subject = 'Hello from ' + n, text = m + '\n\n' + n + (f ? ' (' + f + ')' : '');
+    location.href = 'mailto:manasvinikottapally@outlook.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+    $('formnote').textContent = "Your email app should open now. If it doesn't, email manasvinikottapally@outlook.com directly.";
+  });
+}
+</script>
+</main>
+<div class="pnav" role="navigation" aria-label="Previous and next page"><a class="prev" href="about.html" data-name="About"><i class="chev l" aria-hidden="true"></i><span>Back:</span> About</a></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="scene.js"></script>
+<script src="deck.js"></script>
+</body>
+</html>
